@@ -1,0 +1,66 @@
+2026-07-17 09:59:15 | INFO | [5f5e7f88] | client.__init__ | BinanceClient initialized successfully.
+2026-07-17 09:59:15 | INFO | [5f5e7f88] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-17 09:59:15 | INFO | [5f5e7f88] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 09:59:16 | INFO | [5f5e7f88] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 09:59:16 | INFO | [5f5e7f88] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 09:59:16 | INFO | [5f5e7f88] | client.place_order | Sending API Request: MARKET BUY BTCUSDT qty=0.0010 price=None
+2026-07-17 09:59:17 | ERROR | [5f5e7f88] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:00:01 | INFO | [9e81c979] | client.__init__ | BinanceClient initialized successfully.
+2026-07-17 10:00:01 | INFO | [9e81c979] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=LIMIT, qty=0.01, price=50
+2026-07-17 10:00:01 | INFO | [9e81c979] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:00:02 | INFO | [9e81c979] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:00:02 | INFO | [9e81c979] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:00:02 | INFO | [9e81c979] | client.place_order | Sending API Request: LIMIT BUY BTCUSDT qty=0.0100 price=50.00
+2026-07-17 10:00:02 | ERROR | [9e81c979] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:01:59 | INFO | [48bed00a] | client.__init__ | BinanceClient initialized successfully. testnet=False
+2026-07-17 10:01:59 | INFO | [48bed00a] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None
+2026-07-17 10:01:59 | INFO | [48bed00a] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:02:00 | INFO | [48bed00a] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:02:00 | INFO | [48bed00a] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:02:00 | INFO | [48bed00a] | client.place_order | Sending API Request: MARKET BUY BTCUSDT qty=0.001 price=None
+2026-07-17 10:02:01 | ERROR | [48bed00a] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:05:13 | INFO | [8e212edf] | client.__init__ | BinanceClient initialized successfully. testnet=True
+2026-07-17 10:05:13 | INFO | [8e212edf] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=SELL, type=MARKET, qty=0.001, price=None
+2026-07-17 10:05:13 | INFO | [8e212edf] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:05:15 | INFO | [8e212edf] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:05:15 | INFO | [8e212edf] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:05:15 | INFO | [8e212edf] | client.place_order | Sending API Request: MARKET SELL BTCUSDT qty=0.0010 price=None
+2026-07-17 10:05:15 | ERROR | [8e212edf] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:09:07 | INFO | [84c88f6e] | client.__init__ | BinanceClient initialized successfully. testnet=False
+2026-07-17 10:09:07 | INFO | [84c88f6e] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=SELL, type=MARKET, qty=0.01, price=None
+2026-07-17 10:09:07 | INFO | [84c88f6e] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:09:08 | INFO | [84c88f6e] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:09:08 | INFO | [84c88f6e] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:09:08 | INFO | [84c88f6e] | client.place_order | Sending API Request: MARKET SELL BTCUSDT qty=0.010 price=None
+2026-07-17 10:09:08 | ERROR | [84c88f6e] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:10:56 | INFO | [bae8695e] | client.__init__ | BinanceClient initialized successfully. testnet=False
+2026-07-17 10:10:56 | INFO | [bae8695e] | orders.execute_order | Incoming request: symbol=3, side=SELL, type=MARKET, qty=0.01, price=None
+2026-07-17 10:11:13 | INFO | [c7d14dbd] | client.__init__ | BinanceClient initialized successfully. testnet=False
+2026-07-17 10:11:13 | INFO | [c7d14dbd] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.01, price=None
+2026-07-17 10:11:13 | INFO | [c7d14dbd] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:11:14 | INFO | [c7d14dbd] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:11:14 | INFO | [c7d14dbd] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:11:14 | INFO | [c7d14dbd] | client.place_order | Sending API Request: MARKET BUY BTCUSDT qty=0.010 price=None
+2026-07-17 10:11:14 | ERROR | [c7d14dbd] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:13:17 | INFO | [55658815] | client.__init__ | BinanceClient initialized successfully. testnet=False
+2026-07-17 10:13:17 | INFO | [55658815] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.01, price=None
+2026-07-17 10:13:17 | INFO | [55658815] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:13:18 | INFO | [55658815] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:13:18 | INFO | [55658815] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:13:18 | INFO | [55658815] | client.place_order | Sending API Request: MARKET BUY BTCUSDT qty=0.010 price=None
+2026-07-17 10:13:18 | ERROR | [55658815] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action
+2026-07-17 10:18:39 | INFO | [2fefc86c] | client.__init__ | BinanceClient (Spot) initialized successfully. testnet=False, time_offset=-74927ms
+2026-07-17 10:18:39 | INFO | [2fefc86c] | orders.execute_order | Incoming request: symbol=BTCYSDT, side=BUY, type=MARKET, qty=0.01, price=None
+2026-07-17 10:18:39 | INFO | [2fefc86c] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:18:41 | INFO | [2fefc86c] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:18:41 | WARNING | [2fefc86c] | orders.execute_order | Could not find exchange rules for BTCYSDT. Falling back to default precision.
+2026-07-17 10:18:41 | INFO | [2fefc86c] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:18:41 | INFO | [2fefc86c] | client.place_order | Sending API Request: MARKET BUY BTCYSDT qty=0.01 price=None
+2026-07-17 10:18:41 | ERROR | [2fefc86c] | client.place_order | BinanceAPIException [-2015]: Invalid API-key, IP, or permissions for action.
+2026-07-17 10:23:52 | INFO | [6f59d624] | client.__init__ | BinanceClient (Spot) initialized successfully. testnet=False, time_offset=-74935ms
+2026-07-17 10:23:52 | INFO | [6f59d624] | orders.execute_order | Incoming request: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.01, price=None
+2026-07-17 10:23:52 | INFO | [6f59d624] | client.fetch_exchange_info | Fetching exchange information...
+2026-07-17 10:23:53 | INFO | [6f59d624] | client.fetch_exchange_info | Exchange information retrieved successfully.
+2026-07-17 10:23:53 | INFO | [6f59d624] | orders.execute_order | Validated request successfully with exchange rules.
+2026-07-17 10:23:53 | INFO | [6f59d624] | client.place_order | Sending API Request: MARKET BUY BTCUSDT qty=0.01000000 price=None
+2026-07-17 10:23:53 | ERROR | [6f59d624] | client.place_order | BinanceAPIException [-2010]: Account has insufficient balance for requested action.
